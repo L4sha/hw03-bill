@@ -12,8 +12,9 @@ console.log("მეგობრების რაოდენობა:", frien
 console.log("მეგობრების წილი:", share);
 console.log("ნაშთი:", leftover);
 
-(friends % 2 === 0) ? console.log(`მეგობრების რაოდენობა ლუწია `)
-                  : console.log(`მეგობრების რაოდენობა კენტია`);
+(friends % 2 === 0) 
+? console.log(`მეგობრების რაოდენობა ლუწია `)
+: console.log(`მეგობრების რაოდენობა კენტია`);
 
 const canPay = wallet >= share && bill > 0;
 console.log("საფულეში საკმარისი თანხაა და ანგარიში 0-ზე მეტია:", canPay);
